@@ -1,0 +1,159 @@
+[
+  {
+    "publicationNumber": "868666-2026",
+    "url": "https://ted.europa.eu/en/notice/-/detail/868666-2026",
+    "pdfUrl": "https://ted.europa.eu/en/notice/868666-2026/pdf",
+    "xmlUrl": "https://ted.europa.eu/en/notice/868666-2026/xml",
+    "publishedAt": "2026-12-15",
+    "dispatchDate": "2026-12-14",
+    "noticeType": "cn-standard",
+    "formType": "competition",
+    "procedureType": "open",
+    "contractNature": [
+      "supplies"
+    ],
+    "cpvCodes": [
+      "42000000"
+    ],
+    "title": "Kassen-, Kontroll- und Managementsystem für Pforzheimer Bäder",
+    "officialTitle": "Germany – Industrial machinery – Kassen-, Kontroll- und Managementsystem für Pforzheimer Bäder",
+    "description": "Kassen-, Kontroll- und Managementsystem für Pforzheimer Bäder",
+    "buyerName": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
+    "buyerCountry": "DEU",
+    "buyerEmail": "",
+    "buyerLegalType": "la",
+    "buyerMainActivity": "gen-pub",
+    "placeOfPerformanceCountry": [
+      "DEU"
+    ],
+    "placeOfPerformanceCity": [
+      "Pforzheim"
+    ],
+    "placeOfPerformanceNuts": [
+      "DE129"
+    ],
+    "deadline": "2027-01-15",
+    "deadlineDateTime": null,
+    "estimatedValue": null,
+    "estimatedValueCurrency": null,
+    "awardedValue": null,
+    "awardedValueCurrency": null,
+    "winnerName": null,
+    "winnerCountry": [],
+    "durationValue": null,
+    "durationUnit": null,
+    "documentUrls": [
+      "https://www.vergabe24.de/vergabeunterlagen/54321-Tender-1a25ee4b498-7bad711c72ed7d10"
+    ],
+    "submissionUrls": [
+      "https://www.vergabe24.de"
+    ],
+    "legalBasis": [
+      "32014L0024"
+    ],
+    "ojsIssue": "243/2026",
+    "noticeIdentifier": "67e3bb21-fdb9-49de-a9b3-9d901545d52a",
+    "textLanguage": "deu"
+  },
+  {
+    "publicationNumber": "870329-2026",
+    "url": "https://ted.europa.eu/en/notice/-/detail/870329-2026",
+    "pdfUrl": "https://ted.europa.eu/en/notice/870329-2026/pdf",
+    "xmlUrl": "https://ted.europa.eu/en/notice/870329-2026/xml",
+    "publishedAt": "2026-12-15",
+    "dispatchDate": "2026-12-14",
+    "noticeType": "can-standard",
+    "formType": "result",
+    "procedureType": "open",
+    "contractNature": [
+      "services"
+    ],
+    "cpvCodes": [
+      "72000000"
+    ],
+    "title": "Personaldienstleistungen",
+    "officialTitle": "Germany – IT services: consulting, software development, Internet and support – Personaldienstleistungen",
+    "description": "Abschluss einer Rahmenvereinbarung über die Beschaffung von Personaldienstleistungen",
+    "buyerName": "ProVitako Marketing- und Dienstleistungsgesellschaft der Kommunalen IT-Dienstleister e.G.",
+    "buyerCountry": "DEU",
+    "buyerEmail": "",
+    "buyerLegalType": "la",
+    "buyerMainActivity": "gen-pub",
+    "placeOfPerformanceCountry": [
+      "DEU"
+    ],
+    "placeOfPerformanceCity": [],
+    "placeOfPerformanceNuts": [],
+    "deadline": null,
+    "deadlineDateTime": null,
+    "estimatedValue": null,
+    "estimatedValueCurrency": null,
+    "awardedValue": null,
+    "awardedValueCurrency": null,
+    "winnerName": "Gofore GmbH Bechtle AG SINC GmbH virtual7 GmbH Bechtle AG SINC GmbH SINC GmbH Bechtle AG CGI Deutschland B.V. & Co KG CGI Deutschland B.V. & Co KG Bechtle AG Hays AG Bechtle AG SINC GmbH Hays AG T60 Consulting GmbH Becht…",
+    "winnerCountry": [
+      "DEU"
+    ],
+    "durationValue": null,
+    "durationUnit": null,
+    "documentUrls": [],
+    "submissionUrls": [],
+    "legalBasis": [
+      "32014L0024"
+    ],
+    "ojsIssue": "243/2026",
+    "noticeIdentifier": "9befdc72-8a53-4cb7-ab19-fdd335f1b5a2",
+    "textLanguage": "deu"
+  },
+  {
+    "publicationNumber": "868349-2026",
+    "url": "https://ted.europa.eu/en/notice/-/detail/868349-2026",
+    "pdfUrl": "https://ted.europa.eu/en/notice/868349-2026/pdf",
+    "xmlUrl": "https://ted.europa.eu/en/notice/868349-2026/xml",
+    "publishedAt": "2026-12-15",
+    "dispatchDate": "2026-12-14",
+    "noticeType": "can-standard",
+    "formType": "result",
+    "procedureType": "neg-w-call",
+    "contractNature": [
+      "services"
+    ],
+    "cpvCodes": [
+      "72000000",
+      "72263000"
+    ],
+    "title": "ERP-System Einführung / Migration",
+    "officialTitle": "Germany – IT services: consulting, software development, Internet and support – ERP-System Einführung / Migration",
+    "description": "Dienstleistungsauftrag über Daten- und Prozessmigration als Upgrade von Microsoft Dynamics NAV17 auf Microsoft Business Central Online mit anschließendem Support.",
+    "buyerName": "M3B GmbH",
+    "buyerCountry": "DEU",
+    "buyerEmail": "",
+    "buyerLegalType": "pub-undert-ra",
+    "buyerMainActivity": "rcr",
+    "placeOfPerformanceCountry": [
+      "DEU"
+    ],
+    "placeOfPerformanceCity": [],
+    "placeOfPerformanceNuts": [],
+    "deadline": null,
+    "deadlineDateTime": null,
+    "estimatedValue": null,
+    "estimatedValueCurrency": null,
+    "awardedValue": 0.01,
+    "awardedValueCurrency": "EUR",
+    "winnerName": "dicobis GmbH",
+    "winnerCountry": [
+      "DEU"
+    ],
+    "durationValue": 48,
+    "durationUnit": "MONTH",
+    "documentUrls": [],
+    "submissionUrls": [],
+    "legalBasis": [
+      "32014L0024"
+    ],
+    "ojsIssue": "243/2026",
+    "noticeIdentifier": "d64d4e91-dcd1-40da-ac9c-15b7b511cc2f",
+    "textLanguage": "deu"
+  }
+]
